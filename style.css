@@ -1,0 +1,208 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "poppins", "sans-serif";
+}
+
+header{
+    height: 100vh;
+    width: 100%;
+    background: url(images/background.png) no-repeat;
+    background-position: center;    
+}
+
+header nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 2000;
+}
+
+nav .navbar{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px auto 20px auto;
+}
+
+.navbar .logo{
+    height: 80px;
+    width: 150px;
+}
+
+.navbar .logo img{
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
+}
+
+/* this is menu */
+.navbar .menu{
+    display: flex;
+}
+
+.navbar .menu li{
+    margin: 0 10px;
+    list-style: none;
+}
+
+.menu li a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400px;
+    color: #2c3e50;
+}
+
+.menu li a:hover{
+    color: black;
+}
+
+/* this is searchbar */
+
+.navbar .search-box{
+    position: relative;
+    height: 50px;
+    width: 250px;
+}
+
+.search-box input{
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    left: 0;
+    top: 0;
+    color: #2c3e50;
+    font-size: 15px;
+    padding: 0 10px 0 40px;
+    outline: none;
+    border: 2px solid #2c3e50;
+    border-radius: 5px;
+}
+
+.search-box a{
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 20px;
+    padding: 0 5px 0 0;
+    border-right: 2px solid #2c3e50;
+    padding: 0 5px;
+}
+
+.content{
+    position: absolute;
+    top: 33%;
+    left: 7%;
+    z-index: 2000;
+}
+
+.content .text{
+    font-size: 27px;
+    color: #2c3e50;
+}
+
+.content .name{
+    font-size: 75px;
+    margin: -10px 0 0 -10px;
+    color: #2c3e50;
+}
+
+.content .job{
+    color: #2c3e50;
+    font-size: 40px;
+    display: flex;
+}
+
+.content .job .typing-text{
+    color: hsl(0, 100%, 65%);
+    margin-left: 10px;
+    white-space: nowrap;
+    border-right: 2px solid hsl(0, 100%, 65%);
+    overflow: hidden;
+    animation: typing 5s steps(15) infinite;
+    /* background: blue; */
+}
+
+@keyframes typing{
+    0%{
+        width: 0ch;
+    }
+    50%{
+        width: 13ch;
+    }
+    100%{
+        width: 0ch;
+    }
+}
+
+.text-content .buttons{
+    margin: 20px 0 0 50px;
+}
+
+.buttons button{
+    font-size: 18px;
+    color: #fff;
+    border: none;
+    padding: 8px 6px;
+    background: linear-gradient(135deg, hsl(0, 89%, 60%), hsl(240, 100%, 64%));
+    border-radius: 6px;
+    margin: 0 10px;
+    outline: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.buttons button:hover{
+    transform: scale(0.98);
+    box-shadow: 0px 0px 5px rgb(0, 26, 255);
+}
+
+header .wick img{
+    position: absolute;
+    height: 95%;
+    right: 20%;
+    bottom: 0;
+}
+
+header .mediaicons{
+    position: absolute;
+    right: 40px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+header .mediaicons a{
+    color: #2c3e50;
+    font-size: 20px;
+    margin: 3px 0;
+    font-weight: 500;
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.mediaicons a:hover{
+    opacity: 1;
+    animation: burst 0.1s ease-out 0s 5;
+}
+
+@keyframes burst{
+    0%{
+        transform: scale(1);
+        opacity: 1;
+    }
+    50%{
+        transform: scale(1.2);
+        color: rgb(255, 0, 0);
+        opacity: 0.7;
+    }
+    100%{
+        transform: scale(1);
+        opacity: 1;
+    }
+}
